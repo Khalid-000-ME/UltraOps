@@ -1,0 +1,26 @@
+# MSP AI Co-Pilot Backend Environment Variables
+# Copy this file to .env and configure as needed
+
+# AWS Configuration (Optional - uses ~/.aws/credentials by default)
+AWS_REGION=us-west-2
+
+# Amazon Nova Model Configuration
+BEDROCK_MODEL_ID=amazon.nova-pro-v1:0
+
+# Application Configuration
+SECRET_KEY=your-secret-key-change-in-production
+DEBUG=False
+
+# Instructions:
+# 1. Make sure you have AWS credentials configured in ~/.aws/credentials
+# 2. Copy this file: cp env_template.txt .env (optional - defaults work)
+# 3. Make sure your AWS account has Bedrock access enabled
+# 4. Verify the Nova model is available in your region
+# 
+# AWS Credentials Setup:
+# The application will automatically use credentials from ~/.aws/credentials
+# You can set these up using: aws configure
+# Or manually create ~/.aws/credentials with:
+# [default]
+# aws_access_key_id = your_access_key
+# aws_secret_access_key = your_secret_key
