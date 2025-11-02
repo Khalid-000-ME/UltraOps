@@ -1,5 +1,7 @@
 # UltraOps
 
+**A unified AI co-pilot for IT Teams to classify critical alerts, identify them and classify them automatically.**
+
 An intelligent AI agent orchestration system designed to automate IT operations for Managed Service Providers (MSPs) and IT teams. UltraOps uses a multi-agent architecture powered by AWS Bedrock to handle alerts, tickets, patching, scripting, asset management, and client operations through a conversational interface.
 
 ## 🚀 Features
@@ -28,6 +30,14 @@ An intelligent AI agent orchestration system designed to automate IT operations 
 - **Component Generation**: Dynamic React component creation
 - **LocalStorage Management**: Client-side data persistence
 - **Responsive Design**: Modern UI with Tailwind CSS
+
+## 🔄 System Flow
+
+<div align="center">
+  <img src="flow/flow.png" alt="UltraOps System Flow Diagram" width="600">
+</div>
+
+*The diagram above illustrates the complete workflow from user interaction through AI agent orchestration to final response generation.*
 
 ## 📋 Prerequisites
 
